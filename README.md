@@ -141,6 +141,7 @@ Happy Coding! ⭐
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Mohankumar07711/LeetCode-Tracker/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Mohankumar07711/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
 ## String
 |  |
@@ -150,4 +151,8 @@ Happy Coding! ⭐
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Mohankumar07711/LeetCode-Tracker/tree/master/0014-longest-common-prefix) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Mohankumar07711/LeetCode-Tracker/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
